@@ -1,0 +1,76 @@
+{
+  "name": "@datacircle/koa",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. GTM means go-to-market. GTM APIs are the APIs sales and marketing teams use. This package is Koa middleware for Datacircle's open API. List every API and see which provider ranks first on each one. Search every provider's pricing plans. See where a provider ranks. No API key needed.",
+  "keywords": [
+    "koa",
+    "koa-middleware",
+    "middleware",
+    "router",
+    "api-client",
+    "gtm",
+    "gtm-apis",
+    "api",
+    "api-directory",
+    "api-pricing",
+    "b2b-data",
+    "data-enrichment",
+    "datacircle"
+  ],
+  "homepage": "https://datacircle.dev",
+  "bugs": {
+    "url": "https://github.com/waynehamadi/koa-datacircle/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waynehamadi/koa-datacircle.git"
+  },
+  "license": "MIT",
+  "author": "Datacircle <wayne@datacircle.dev> (https://datacircle.dev)",
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "types/index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test test/stand.test.js && tsc -p test/tsconfig.json",
+    "test:live": "node --test test/live.test.js"
+  },
+  "peerDependencies": {
+    "@types/koa": "^2.11.0 || ^3.0.0",
+    "koa": "^2.0.0 || ^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@types/koa": {
+      "optional": true
+    },
+    "koa": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@koa/router": "^15.7.1",
+    "@types/koa": "^3.0.3",
+    "@types/koa-mount": "^4.0.5",
+    "@types/node": "^22.0.0",
+    "koa": "^3.3.0",
+    "koa-mount": "^4.2.0",
+    "koa2": "npm:koa@^2.16.4",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
